@@ -10,7 +10,6 @@ import {
   FiLayers,
   FiCode,
   FiCpu,
-  FiClock,
   FiChevronDown,
   FiChevronUp,
   FiCheckCircle,
@@ -19,8 +18,70 @@ import {
 import './Projects.css'
 
 const projects = [
+
   {
     id: '01',
+    title: 'StudyLoop',
+    category: 'FULL-STACK AI APPLICATION',
+
+    description:
+      'An Arabic study platform that turns lectures into verified concepts, explanations and quizzes, then tracks understanding with spaced review. Local language models are wrapped in deterministic checks so every claim traces back to the student’s own text.',
+
+    image: '/23.png',
+    imageAlt: 'StudyLoop library and book reader interface',
+
+    stack: ['React', 'TypeScript', 'Laravel', 'PostgreSQL', 'Ollama'],
+
+    github:
+      'https://github.com/pierre-salameh/StudyLoop',
+
+    demo:
+      'https://studyloop.pierresalameh.workers.dev',
+
+    featured: true,
+
+    metrics: [
+      { value: '34%', label: 'Flawed Questions Caught' },
+      { value: '04', label: 'Explanation Styles' },
+      { value: '03', label: 'Fallback Tiers' },
+      { value: '56', label: 'Automated Tests' },
+    ],
+
+    architecture: [
+      {
+        icon: <FiLayers />,
+        title: 'Frontend',
+        detail: 'React + TypeScript · RTL book reader',
+      },
+      {
+        icon: <FiDatabase />,
+        title: 'Backend',
+        detail: 'Laravel 12 · PostgreSQL · queues',
+      },
+      {
+        icon: <FiCpu />,
+        title: 'AI Pipeline',
+        detail: 'Local LLMs through Ollama',
+      },
+      {
+        icon: <FiShield />,
+        title: 'Verification',
+        detail: 'Verbatim proof + verifier stage',
+      },
+    ],
+
+    features: [
+      'Concept extraction with quotes verified in code',
+      'Explanations in four styles with a separate verification stage',
+      'Quizzes whose evidence sentence supports the answer key',
+      'Understanding score with spaced-repetition review',
+      'Audit command that excludes non-statement questions',
+      'Unit and API tests, plus a static demo on Cloudflare',
+    ],
+  },
+
+  {
+    id: '02',
     title: 'Technology Café',
     category: 'FULL-STACK WEB APPLICATION',
     description:
@@ -80,7 +141,7 @@ const projects = [
   },
 
   {
-    id: '02',
+    id: '03',
     title: 'Banking Management System',
     category: 'REACT.JS APPLICATION',
 
@@ -137,60 +198,6 @@ const projects = [
     ],
   },
 
-  {
-    id: '03',
-    title: 'OS Scheduling Simulator',
-    category: 'SOFTWARE ENGINEERING · C#',
-
-    description:
-      'A desktop simulator that compares CPU scheduling algorithms and visualizes their scheduling behavior.',
-
-    image: '/22.png',
-    imageAlt: 'C sharp CPU scheduling simulator',
-
-    stack: ['C#', '.NET', 'FCFS', 'Round Robin'],
-
-    github:
-      'https://github.com/pierre-salameh/Pierre_Alogrithms',
-
-    metrics: [
-      { value: '02', label: 'Algorithms' },
-      { value: 'FCFS', label: 'Scheduling Method' },
-      { value: 'RR', label: 'Round Robin' },
-    ],
-
-    architecture: [
-      {
-        icon: <FiCpu />,
-        title: 'FCFS',
-        detail: 'First Come First Served',
-      },
-      {
-        icon: <FiClock />,
-        title: 'Round Robin',
-        detail: 'Time-quantum scheduling',
-      },
-      {
-        icon: <FiCode />,
-        title: 'Simulation',
-        detail: 'Process execution behavior',
-      },
-      {
-        icon: <FiLayers />,
-        title: 'Visualization',
-        detail: 'Scheduling comparison',
-      },
-    ],
-
-    features: [
-      'FCFS scheduling simulation',
-      'Round Robin scheduling simulation',
-      'Process arrival time input',
-      'Burst time input',
-      'Time quantum configuration',
-      'Execution behavior visualization',
-    ],
-  },
 ]
 
 function BankingPreview() {
